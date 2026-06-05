@@ -1,0 +1,249 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-image: url(https://i.pinimg.com/originals/ae/9b/e1/ae9be178fac17c37c1ef47e1a0c06241.jpg);
+    background-size: cover;
+}
+
+.monday{
+    background-color: rgb(179, 189, 189);
+    color: black;
+    text-align: center;
+    float: left;
+    padding: 10px;
+    width: 12.7%;
+    height: 50px;
+}
+.tuesday{
+    background-color: rgb(179, 189, 189);
+    color: black;
+    text-align: center;
+    float: left;
+    padding: 10px;
+    width: 12.7%;
+    height: 50px;
+    margin-left: 0.2%;
+}
+.wednesday{
+    background-color: rgb(179, 189, 189);
+    color: black;
+    text-align: center;
+    float: left;
+    padding: 10px;
+    width: 12.7%;
+    height: 50px;
+    margin-left: 0.2%;
+}
+.thursday{
+    background-color: rgb(179, 189, 189);
+    color: black;
+    text-align: center;
+    float: left;
+    padding: 10px;
+    width: 12.7%;
+    height: 50px;
+    margin-left: 0.2%;
+}
+.friday{
+    background-color: rgb(179, 189, 189);
+    color: black;
+    text-align: center;
+    float: left;
+    padding: 10px;
+    width: 12.7%;
+    height: 50px;
+    margin-left: 0.2%;
+}
+.saturday{
+    background-color: rgb(179, 189, 189);
+    color: black;
+    text-align: center;
+    float: left;
+    padding: 10px;
+    width: 12.7%;
+    height: 50px;
+    margin-left: 0.2%;
+}
+.sunday{
+    background-color: rgb(179, 189, 189);
+    color: black;
+    text-align: center;
+    float: left;
+    padding: 10px;
+    width: 12.7%;
+    height: 50px;
+    margin-left: 0.2%;
+}
+.allshrift{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    color: ;
+}
+.psone{
+    background-color: rgb(115, 115, 232);
+    float: left;
+    padding: 10px;
+    width: 12.7%;
+    height: 80px;
+}
+.pstwo{
+    background-color: rgb(115, 115, 232);
+    float: left;
+    padding: 10px;
+    width: 12.7%;
+    height: 80px;
+    margin-left: 0.2%;
+}
+.pstheree{
+    background-color: rgb(115, 115, 232);
+    float: left;
+    width: 12.7%;
+    height: 80px;
+    padding: 10px;
+    margin-left: 0.2%;
+}
+.psfour{
+    background-color: rgb(115, 115, 232);
+    float: left;
+    width: 12.7%;
+    height: 80px;padding: 10px;
+    margin-left: 0.2%;
+}
+.psfive{
+    background-color: rgb(115, 115, 232);
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+}
+.pssix{
+    background-color: rgb(115, 115, 232);
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+}
+.psseven{
+    background-color: rgb(115, 115, 232);
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+    margin-bottom: 0.7%;
+}
+.aqone{
+    background-color: rgb(231, 28, 95);
+    float: inline-start;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+}
+.aqtwo{
+    background-color: rgb(235, 22, 22);
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+}
+.aqtheree{
+    background-color: cadetblue;
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+}
+.aqfour{
+    background-color: rgb(235, 22, 22);
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+}
+.aqfive{
+    background-color: cadetblue;
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+}
+.aqsix{
+    background-color: rgb(255, 115, 0);
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+}
+.aqseven{
+    background-color: rgb(0, 153, 255);
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+    margin-bottom: 0.7%;
+}
+.lsone{
+    background-color: greenyellow;
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+}
+.lstwo{
+    background-color: rgb(231, 28, 95);
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+}
+.lstheree{
+    background-color: greenyellow;
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+}
+.lsfour{
+    background-color: greenyellow;
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+}
+.lsfive{
+    background-color: greenyellow;
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+}
+.lssix{
+    background-color: red;
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+}
+.lsseven{
+    background-color: red;
+    float: left;
+    width: 12.7%;
+    padding: 10px;
+    height: 80px;
+    margin-left: 0.2%;
+}
